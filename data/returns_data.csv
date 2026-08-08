@@ -1,0 +1,19 @@
+return_id,product_id,product_name,sku,color,size,return_reason_category,return_reason_detail,days_to_return,return_date
+RTN-8801,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-ONY-M,Onyx,M,Fit - Waistband,Waistband rolls down during wear,12,2025-11-14
+RTN-8802,SL-BRIEF-01,Soft Lounge Brief,SL-BRIEF-01-SAB-S,Sable,S,Fit - Waistband,Elastic digs in and rolls,6,2025-11-15
+RTN-8803,SL-DRESS-01,Soft Lounge Dress,SL-DRESS-01-BON-M,Bone,M,Changed Mind,No longer wanted,20,2025-11-18
+RTN-8804,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-ONY-XL,Onyx,XL,Fit - Runs Small,Sized up needed for hip,9,2025-11-22
+RTN-8805,SL-DRESS-01,Soft Lounge Dress,SL-DRESS-01-SAB-S,Sable,S,Quality - Pilling,Fabric pilled after two washes,25,2025-11-30
+RTN-8806,SL-BRIEF-01,Soft Lounge Brief,SL-BRIEF-01-ONY-M,Onyx,M,Fit - Runs Small,"Ran small, sized up recommended",7,2025-12-05
+RTN-8807,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-BON-2X,Bone,2X,Fit - Waistband,Waistband rolling,14,2025-12-09
+RTN-8808,SL-DRESS-01,Soft Lounge Dress,SL-DRESS-01-ONY-3X,Onyx,3X,Fit - Sizing Chart Mismatch,Too snug in bust vs size chart,18,2025-12-14
+RTN-8809,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-SAB-L,Sable,L,Fit - Waistband,Rolls down when sitting,10,2025-12-20
+RTN-8810,SL-BRIEF-01,Soft Lounge Brief,SL-BRIEF-01-BON-XL,Bone,XL,Wrong Item Shipped,Received wrong size,4,2025-12-23
+RTN-8811,SL-DRESS-01,Soft Lounge Dress,SL-DRESS-01-ONY-XL,Onyx,XL,Fit - Runs Small,Runs small through shoulders,11,2026-01-06
+RTN-8812,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-ONY-S,Onyx,S,Fit - Waistband,Waistband does not stay in place,8,2026-01-11
+RTN-8813,SL-BRIEF-01,Soft Lounge Brief,SL-BRIEF-01-SAB-2X,Sable,2X,Changed Mind,No longer needed,15,2026-01-16
+RTN-8814,SL-DRESS-01,Soft Lounge Dress,SL-DRESS-01-BON-M,Bone,M,Quality - Pilling,Pilling under arms,22,2026-01-22
+RTN-8815,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-SAB-XL,Sable,XL,Fit - Waistband,"Rolling waistband, wider elastic requested",13,2026-01-26
+RTN-8816,SL-DRESS-01,Soft Lounge Dress,SL-DRESS-01-ONY-L,Onyx,L,Fit - Runs Small,Sizing ran small at waist,9,2026-02-02
+RTN-8817,SL-BRIEF-01,Soft Lounge Brief,SL-BRIEF-01-ONY-3X,Onyx,3X,Quality - Seam,Seam unraveled after one wash,28,2026-02-06
+RTN-8818,SL-BODY-01,Soft Lounge Bodysuit,SL-BODY-01-BON-M,Bone,M,Fit - Waistband,Waistband rolling issue,10,2026-02-10

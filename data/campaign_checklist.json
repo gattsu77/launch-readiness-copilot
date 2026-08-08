@@ -1,0 +1,74 @@
+{
+  "launch_id": "LNCH-2026-0315-SL",
+  "launch_name": "Soft Lounge Spring Drop",
+  "launch_date": "2026-03-15",
+  "paid_media_start_date": "2026-03-10",
+  "email_send_date": "2026-03-14",
+  "influencer_seeding_date": "2026-02-25",
+  "campaign_tasks": [
+    {
+      "task_id": "CMP-01",
+      "task_name": "Finalize hero campaign video asset",
+      "owner_team": "Creative",
+      "status": "blocked",
+      "due_date": "2026-03-01",
+      "notes": "Waiting on final legal approval of on-model footage. Blocked since 2026-02-24."
+    },
+    {
+      "task_id": "CMP-02",
+      "task_name": "Product photography for PDP (all colors)",
+      "owner_team": "Creative",
+      "status": "in_progress",
+      "due_date": "2026-03-05",
+      "notes": "SL-103 Bike Short photography not yet scheduled; style still in draft PDP status."
+    },
+    {
+      "task_id": "CMP-03",
+      "task_name": "Email campaign copy and design",
+      "owner_team": "Marketing",
+      "status": "complete",
+      "due_date": "2026-02-28",
+      "notes": null
+    },
+    {
+      "task_id": "CMP-04",
+      "task_name": "Paid social ad creative",
+      "owner_team": "Marketing",
+      "status": "in_progress",
+      "due_date": "2026-03-08",
+      "notes": "Depends on hero video asset (CMP-01)."
+    },
+    {
+      "task_id": "CMP-05",
+      "task_name": "Influencer seeding shipment",
+      "owner_team": "Marketing",
+      "status": "not_started",
+      "due_date": "2026-02-25",
+      "notes": "Sample units not yet pulled from warehouse. Seeding date has already passed."
+    },
+    {
+      "task_id": "CMP-06",
+      "task_name": "PDP copy and metadata QA",
+      "owner_team": "Merchandising",
+      "status": "in_progress",
+      "due_date": "2026-03-03",
+      "notes": "3 of 4 styles missing care instructions; pending merch sign-off before publish."
+    },
+    {
+      "task_id": "CMP-07",
+      "task_name": "Customer service FAQ and talking points",
+      "owner_team": "CX",
+      "status": "complete",
+      "due_date": "2026-03-01",
+      "notes": "Includes guidance on fit questions based on prior Soft Lounge feedback."
+    },
+    {
+      "task_id": "CMP-08",
+      "task_name": "Site merchandising and collection page build",
+      "owner_team": "E-commerce",
+      "status": "in_progress",
+      "due_date": "2026-03-09",
+      "notes": null
+    }
+  ]
+}

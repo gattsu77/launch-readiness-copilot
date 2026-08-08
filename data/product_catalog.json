@@ -1,0 +1,77 @@
+{
+  "launch_id": "LNCH-2026-0315-SL",
+  "launch_name": "Soft Lounge Spring Drop",
+  "collection": "Soft Lounge",
+  "products": [
+    {
+      "product_id": "SL-101",
+      "name": "Soft Lounge Long Slip Dress",
+      "category": "Dresses",
+      "colors": ["Onyx", "Sable", "Bone"],
+      "sizes": ["XXS", "XS", "S", "M", "L", "XL", "2X", "3X", "4X"],
+      "price_usd": 78.00,
+      "description": "A slip dress cut from our signature Soft Lounge fabric, featuring adjustable straps and a bias-cut hem that skims the body.",
+      "care_instructions": "Hand wash cold. Do not bleach. Lay flat to dry. Do not iron.",
+      "primary_fabric": "92% Modal, 8% Spandex",
+      "image_urls": [
+        "https://cdn.skims.example/products/SL-101/onyx-front.jpg",
+        "https://cdn.skims.example/products/SL-101/onyx-back.jpg",
+        "https://cdn.skims.example/products/SL-101/sable-front.jpg",
+        "https://cdn.skims.example/products/SL-101/bone-front.jpg"
+      ],
+      "pdp_status": "published",
+      "created_by": "merch_team",
+      "last_updated": "2026-02-18"
+    },
+    {
+      "product_id": "SL-102",
+      "name": "Soft Lounge Ribbed Tank",
+      "category": "Tops",
+      "colors": ["Onyx", "Sable"],
+      "sizes": ["XXS", "XS", "S", "M", "L", "XL", "2X", "3X", "4X"],
+      "price_usd": 42.00,
+      "description": "A ribbed tank in our Soft Lounge fabric with a fitted silhouette and self-fabric binding at the neckline and armholes.",
+      "care_instructions": null,
+      "primary_fabric": "95% Modal, 5% Spandex",
+      "image_urls": [
+        "https://cdn.skims.example/products/SL-102/onyx-front.jpg",
+        "https://cdn.skims.example/products/SL-102/sable-front.jpg"
+      ],
+      "pdp_status": "published",
+      "created_by": "merch_team",
+      "last_updated": "2026-02-20"
+    },
+    {
+      "product_id": "SL-103",
+      "name": "Soft Lounge Bike Short",
+      "category": "Bottoms",
+      "colors": ["Onyx", "Sable", "Bone"],
+      "sizes": ["XXS", "XS", "S", "M", "L", "XL", "2X", "3X", "4X"],
+      "price_usd": 48.00,
+      "description": "",
+      "care_instructions": null,
+      "primary_fabric": "92% Modal, 8% Spandex",
+      "image_urls": [],
+      "pdp_status": "draft",
+      "created_by": "merch_team",
+      "last_updated": "2026-02-11"
+    },
+    {
+      "product_id": "SL-104",
+      "name": "Soft Lounge Cropped Hoodie",
+      "category": "Outerwear",
+      "colors": ["Onyx"],
+      "sizes": ["XS", "S", "M", "L", "XL", "2X", "3X"],
+      "price_usd": 68.00,
+      "description": "A cropped hoodie layering piece in our Soft Lounge fabric with a relaxed fit and ribbed cuffs.",
+      "care_instructions": null,
+      "primary_fabric": "88% Modal, 12% Spandex",
+      "image_urls": [
+        "https://cdn.skims.example/products/SL-104/onyx-front.jpg"
+      ],
+      "pdp_status": "published",
+      "created_by": "merch_team",
+      "last_updated": "2026-02-22"
+    }
+  ]
+}
